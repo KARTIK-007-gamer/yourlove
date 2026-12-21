@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+.vite/
+# Personal photo — remove this line only if you WANT it public in your repo
+src/assets/reference.*
